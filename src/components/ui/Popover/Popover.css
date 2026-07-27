@@ -1,0 +1,26 @@
+.popover-container {
+  position: relative;
+  display: inline-flex;
+}
+
+.popover-panel {
+  position: absolute;
+  z-index: var(--z-popover);
+  margin-block-start: var(--space-2);
+  min-inline-size: 12rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  animation: popover-in var(--duration-fast) var(--ease-emphasized);
+}
+
+.popover-panel--bottom-start { top: 100%; inset-inline-start: 0; }
+.popover-panel--bottom-end { top: 100%; inset-inline-end: 0; }
+.popover-panel--top-start { bottom: 100%; inset-inline-start: 0; margin-block-end: var(--space-2); }
+.popover-panel--top-end { bottom: 100%; inset-inline-end: 0; margin-block-end: var(--space-2); }
+
+@keyframes popover-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}

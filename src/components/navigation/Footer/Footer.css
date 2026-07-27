@@ -1,0 +1,16 @@
+.app-footer {
+  border-block-start: 1px solid var(--border);
+  background: var(--surface-muted);
+  padding-block: var(--space-6);
+}
+
+.app-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-footer-copy {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}

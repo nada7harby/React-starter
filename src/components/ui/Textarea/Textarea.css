@@ -1,0 +1,8 @@
+.textarea {
+  padding-inline: var(--space-3);
+  padding-block: var(--space-2);
+  font-size: var(--font-size-md);
+  font-family: inherit;
+  resize: vertical;
+  min-block-size: 96px;
+}

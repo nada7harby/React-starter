@@ -1,0 +1,4 @@
+.hero-section {
+  padding-block: clamp(var(--space-10), 8vw, var(--space-16));
+  background: linear-gradient(180deg, var(--color-primary-muted) 0%, transparent 100%);
+}

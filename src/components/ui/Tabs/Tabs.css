@@ -1,0 +1,31 @@
+.tabs-list {
+  display: flex;
+  gap: var(--space-1);
+  border-block-end: 1px solid var(--border);
+  overflow-x: auto;
+}
+
+.tabs-trigger {
+  padding-inline: var(--space-4);
+  padding-block: var(--space-3);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--text-secondary);
+  border-block-end: 2px solid transparent;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color var(--duration-fast) var(--ease-standard), border-color var(--duration-fast) var(--ease-standard);
+}
+
+.tabs-trigger:hover {
+  color: var(--text-primary);
+}
+
+.tabs-trigger--active {
+  color: var(--color-primary);
+  border-block-end-color: var(--color-primary);
+}
+
+.tabs-content {
+  padding-block-start: var(--space-4);
+}

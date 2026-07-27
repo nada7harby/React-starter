@@ -1,0 +1,22 @@
+.status-dot-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-sm);
+  color: var(--text-primary);
+}
+
+.status-dot {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+}
+
+.status-dot--default,
+.status-dot--neutral { background: var(--neutral); }
+.status-dot--info { background: var(--info); }
+.status-dot--success { background: var(--success); }
+.status-dot--warning { background: var(--warning); }
+.status-dot--danger { background: var(--danger); }
+.status-dot--processing { background: var(--color-primary); }

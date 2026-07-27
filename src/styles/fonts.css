@@ -1,0 +1,4 @@
+/* Centralized font configuration.
+   Loaded via Google Fonts CDN links in index.html-free approach: using @import
+   keeps font selection isolated to this single file. Swap here to re-brand. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cairo:wght@400;500;600;700&display=swap');

@@ -1,0 +1,247 @@
+/* ==========================================================================
+   Design Tokens — single source of truth for the visual system.
+   Change values here to re-theme the entire application.
+   ========================================================================== */
+
+:root {
+  /* Brand */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-active: #1e40af;
+  --color-primary-foreground: #ffffff;
+  --color-primary-muted: #dbeafe;
+
+  --color-secondary: #7c3aed;
+  --color-secondary-hover: #6d28d9;
+  --color-secondary-foreground: #ffffff;
+  --color-secondary-muted: #ede9fe;
+
+  /* Surfaces */
+  --background: #f8fafc;
+  --foreground: #0f172a;
+
+  --surface: #ffffff;
+  --surface-muted: #f1f5f9;
+  --surface-hover: #f8fafc;
+  --surface-active: #e2e8f0;
+
+  /* Text */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --text-disabled: #cbd5e1;
+  --text-inverse: #f8fafc;
+
+  /* Borders */
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --border-focus: var(--color-primary);
+
+  /* Semantic */
+  --success: #16a34a;
+  --success-foreground: #ffffff;
+  --success-muted: #dcfce7;
+
+  --warning: #d97706;
+  --warning-foreground: #ffffff;
+  --warning-muted: #fef3c7;
+
+  --danger: #dc2626;
+  --danger-foreground: #ffffff;
+  --danger-muted: #fee2e2;
+
+  --info: #0284c7;
+  --info-foreground: #ffffff;
+  --info-muted: #e0f2fe;
+
+  --neutral: #64748b;
+  --neutral-foreground: #ffffff;
+  --neutral-muted: #f1f5f9;
+
+  /* Overlay */
+  --overlay-bg: rgb(15 23 42 / 55%);
+  --overlay-opacity: 0.55;
+
+  /* Typography */
+  --font-family-en: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-family-ar: 'Cairo', 'Tahoma', system-ui, sans-serif;
+  --font-family-base: var(--font-family-en);
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 6%);
+  --shadow-md: 0 4px 12px rgb(15 23 42 / 8%);
+  --shadow-lg: 0 12px 32px rgb(15 23 42 / 12%);
+  --shadow-xl: 0 24px 48px rgb(15 23 42 / 16%);
+
+  /* Layout */
+  --container-max-width: 1440px;
+  --header-height: 72px;
+  --topbar-height: 44px;
+  --footer-height: auto;
+  --sidebar-width: 280px;
+  --sidebar-collapsed-width: 80px;
+  --sidebar-mini-width: 72px;
+
+  /* Breakpoints (mirrored in responsive.config.js) */
+  --bp-xs: 480px;
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+  --bp-3xl: 1920px;
+
+  /* Z-index layers */
+  --z-dropdown: 30;
+  --z-header: 40;
+  --z-sidebar: 50;
+  --z-drawer: 90;
+  --z-overlay: 100;
+  --z-modal: 110;
+  --z-popover: 115;
+  --z-toast: 120;
+  --z-tooltip: 130;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-normal: 200ms;
+  --duration-slow: 320ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* Dark mode — semantic re-mapping, not a naive color inversion. */
+:root[data-theme='dark'] {
+  --color-primary: #3b82f6;
+  --color-primary-hover: #60a5fa;
+  --color-primary-active: #2563eb;
+  --color-primary-foreground: #0b1120;
+  --color-primary-muted: #1e3a8a;
+
+  --color-secondary: #a78bfa;
+  --color-secondary-hover: #c4b5fd;
+  --color-secondary-foreground: #0b1120;
+  --color-secondary-muted: #4c1d95;
+
+  --background: #0b1120;
+  --foreground: #e2e8f0;
+
+  --surface: #111827;
+  --surface-muted: #1a2332;
+  --surface-hover: #1f2937;
+  --surface-active: #273244;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #7c8aa0;
+  --text-disabled: #475569;
+  --text-inverse: #0b1120;
+
+  --border: #24304a;
+  --border-strong: #334155;
+  --border-focus: var(--color-primary);
+
+  --success: #22c55e;
+  --success-foreground: #052e16;
+  --success-muted: #14532d;
+
+  --warning: #f59e0b;
+  --warning-foreground: #451a03;
+  --warning-muted: #78350f;
+
+  --danger: #f87171;
+  --danger-foreground: #450a0a;
+  --danger-muted: #7f1d1d;
+
+  --info: #38bdf8;
+  --info-foreground: #082f49;
+  --info-muted: #075985;
+
+  --neutral: #94a3b8;
+  --neutral-foreground: #0b1120;
+  --neutral-muted: #1e293b;
+
+  --overlay-bg: rgb(2 6 23 / 65%);
+  --overlay-opacity: 0.65;
+
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 24%);
+  --shadow-md: 0 4px 12px rgb(0 0 0 / 32%);
+  --shadow-lg: 0 12px 32px rgb(0 0 0 / 40%);
+  --shadow-xl: 0 24px 48px rgb(0 0 0 / 48%);
+}
+
+:root[lang='ar'] {
+  --font-family-base: var(--font-family-ar);
+}
+
+/* Feed design tokens into Tailwind v4 utility generation. */
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-foreground: var(--color-primary-foreground);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-foreground: var(--color-secondary-foreground);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+
+  --font-family-sans: var(--font-family-base);
+
+  --breakpoint-xs: 480px;
+  --breakpoint-3xl: 1920px;
+}

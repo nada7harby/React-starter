@@ -1,0 +1,80 @@
+/* ==========================================================================
+   Reusable design-system utility classes.
+   Prefer Tailwind utilities for one-off layout; put shared, semantic,
+   or logical-property-heavy rules here instead of repeating them per component.
+   ========================================================================== */
+
+.surface {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.surface-muted {
+  background: var(--surface-muted);
+  border-radius: var(--radius-md);
+}
+
+.text-truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.text-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Content that must always render LTR regardless of page direction
+   (emails, phone numbers, URLs, codes). See components/common/LtrContent. */
+.ltr-content {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: start;
+}
+
+/* Icons that must flip between LTR/RTL (arrows, back buttons, chevrons). */
+[dir='rtl'] .icon-flip {
+  transform: scaleX(-1);
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  block-size: 8px;
+  inline-size: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: var(--radius-full);
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Locks background scroll while an overlay (modal/drawer) is open. */
+.scroll-locked {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.fluid-heading {
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 3rem);
+  line-height: var(--line-height-tight);
+  font-weight: var(--font-weight-bold);
+}
+
+.fluid-subheading {
+  font-size: clamp(1rem, 0.9rem + 0.5vw, 1.25rem);
+  line-height: var(--line-height-relaxed);
+  color: var(--text-secondary);
+}

@@ -1,0 +1,5 @@
+.fullscreen-shell {
+  block-size: 100dvh;
+  inline-size: 100%;
+  overflow: hidden;
+}

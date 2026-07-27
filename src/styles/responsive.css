@@ -1,0 +1,29 @@
+/* ==========================================================================
+   Global responsive safety rules.
+   Component-level responsive behavior lives with each component's CSS file;
+   this file only holds app-wide rules that prevent common layout breakage.
+   ========================================================================== */
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+img,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+table {
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  :root {
+    --header-height: 60px;
+  }
+}

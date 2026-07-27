@@ -1,0 +1,31 @@
+.status-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  border-inline-start-width: 3px;
+  border-inline-start-style: solid;
+}
+
+.status-card--default,
+.status-card--neutral { border-inline-start-color: var(--neutral); }
+.status-card--info { border-inline-start-color: var(--info); }
+.status-card--success { border-inline-start-color: var(--success); }
+.status-card--warning { border-inline-start-color: var(--warning); }
+.status-card--danger { border-inline-start-color: var(--danger); }
+.status-card--processing { border-inline-start-color: var(--color-primary); }
+
+.status-card-icon {
+  display: inline-flex;
+  color: inherit;
+}
+
+.status-card-title {
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.status-card-description {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  margin-block-start: 2px;
+}

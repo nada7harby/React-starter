@@ -1,0 +1,15 @@
+.public-shell {
+  display: flex;
+  flex-direction: column;
+  min-block-size: 100dvh;
+}
+
+.public-shell-content {
+  flex: 1;
+}
+
+.public-shell-brand {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  color: var(--text-primary);
+}

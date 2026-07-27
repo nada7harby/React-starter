@@ -1,0 +1,11 @@
+.status-icon {
+  display: inline-flex;
+}
+
+.status-icon--default,
+.status-icon--neutral { color: var(--neutral); }
+.status-icon--info { color: var(--info); }
+.status-icon--success { color: var(--success); }
+.status-icon--warning { color: var(--warning); }
+.status-icon--danger { color: var(--danger); }
+.status-icon--processing { color: var(--color-primary); }

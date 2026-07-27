@@ -1,0 +1,13 @@
+.page-loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  min-block-size: 40vh;
+  color: var(--text-secondary);
+}
+
+.page-loader-label {
+  font-size: var(--font-size-sm);
+}

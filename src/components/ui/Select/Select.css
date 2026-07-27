@@ -1,0 +1,20 @@
+.select-wrapper {
+  position: relative;
+  display: flex;
+}
+
+.select {
+  appearance: none;
+  padding-inline-start: var(--space-3);
+  padding-inline-end: var(--space-8);
+  cursor: pointer;
+}
+
+.select-chevron {
+  position: absolute;
+  inset-inline-end: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}

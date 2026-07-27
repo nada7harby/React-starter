@@ -1,0 +1,106 @@
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-drawer);
+  background: var(--overlay-bg);
+  animation: overlay-fade-in var(--duration-normal) var(--ease-standard);
+}
+
+.drawer-panel {
+  position: fixed;
+  inset-block: 0;
+  background: var(--surface);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  flex-direction: column;
+  block-size: 100%;
+  animation: drawer-slide-in var(--duration-normal) var(--ease-emphasized);
+}
+
+.drawer-panel--start { inset-inline-start: 0; }
+.drawer-panel--end { inset-inline-end: 0; }
+
+.drawer-panel--sm { inline-size: min(100%, 20rem); }
+.drawer-panel--md { inline-size: min(100%, 28rem); }
+.drawer-panel--lg { inline-size: min(100%, 36rem); }
+.drawer-panel--xl { inline-size: min(100%, 48rem); }
+.drawer-panel--full { inline-size: 100%; }
+
+[dir='ltr'] .drawer-panel--start { animation-name: drawer-slide-in-from-left; }
+[dir='ltr'] .drawer-panel--end { animation-name: drawer-slide-in-from-right; }
+[dir='rtl'] .drawer-panel--start { animation-name: drawer-slide-in-from-right; }
+[dir='rtl'] .drawer-panel--end { animation-name: drawer-slide-in-from-left; }
+
+.drawer-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-5) var(--space-4);
+  border-block-end: 1px solid var(--border);
+}
+
+.drawer-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--text-primary);
+}
+
+.drawer-description {
+  margin-block-start: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+}
+
+.drawer-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 32px;
+  block-size: 32px;
+  border-radius: var(--radius-full);
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.drawer-close:hover {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.drawer-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.drawer-body {
+  padding: var(--space-5);
+  overflow-y: auto;
+  flex: 1;
+}
+
+.drawer-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-block-start: 1px solid var(--border);
+}
+
+@keyframes drawer-slide-in-from-right {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes drawer-slide-in-from-left {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+/* Small mobile screens: drawers become near full-screen regardless of size. */
+@media (max-width: 480px) {
+  .drawer-panel:not(.drawer-panel--full) {
+    inline-size: 100%;
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "app": {
+    "name": "React Starter"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "examples": "Examples",
+    "components": "Components",
+    "table": "Data Table",
+    "rtlLtr": "RTL / LTR",
+    "overlays": "Modals & Drawers",
+    "status": "Status System",
+    "responsive": "Responsive Layout"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "retry": "Retry",
+    "search": "Search",
+    "filter": "Filter",
+    "login": "Sign in",
+    "logout": "Sign out"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "en": "English",
+    "ar": "Arabic"
+  },
+  "table": {
+    "search": "Search...",
+    "noResults": "No results found",
+    "empty": "No data yet",
+    "error": "Something went wrong loading this table",
+    "rowsPerPage": "Rows per page",
+    "of": "of",
+    "selected": "selected",
+    "columns": "Columns"
+  },
+  "errors": {
+    "403": {
+      "title": "Access denied",
+      "description": "You don't have permission to view this page."
+    },
+    "404": {
+      "title": "Page not found",
+      "description": "The page you're looking for doesn't exist or was moved."
+    },
+    "500": {
+      "title": "Something went wrong",
+      "description": "An unexpected error occurred. Please try again later."
+    },
+    "backHome": "Back to home"
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginSubtitle": "Sign in to your account to continue",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?"
+  }
+}
